@@ -1,0 +1,381 @@
+body {
+    background-color: rgb(82, 78, 78);
+    margin: 0;
+    top:0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+    color: rgb(228, 226, 226);
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgb(228, 226, 226);
+}
+
+ul li {
+    list-style: none;
+}
+
+.social-icons {
+  position: fixed; 
+  justify-content: flex-start;
+  top: 80%; 
+  right: 20px; 
+  transform: translateY(-50%); 
+  display: flex;
+  padding-right: 0px;
+  flex-direction: column; 
+  gap: 20px; 
+  z-index: 100; 
+}
+
+.social-icons a {
+  color: #fff; 
+  font-size: 24px; 
+  text-decoration: none; 
+  transition: transform 0.3s ease; 
+}
+
+.social-icons a:hover {
+  transform: scale(1.2); 
+}
+.navbar {
+    margin-top:0%;
+    left:0;
+    display: flex;
+    justify-content: flex-end;
+    align-content: center;
+    column-gap: 100px;
+    padding:10px 0;
+    position: fixed;
+    width: 100%;
+    background-color: rgb(82, 78, 78);
+    z-index: 1000;
+}
+
+.image {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-top: 0px;
+    height: auto;
+}
+
+.name {
+    padding-right: 15%;
+    color: white;
+    font-size: 3rem;
+}
+
+.p2 {
+    font-size: 2rem;
+    animation: slide-up 0.8s ease infinite;
+}
+
+@keyframes slide-up {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+.img {
+    width: 380px;
+    height: 600px;
+    object-fit: cover;
+}
+
+#About {
+    padding-top: 50px;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 30px;
+    gap: 50px;
+    color: rgb(159, 155, 155);
+}
+
+.img-fluid {
+    width: 290px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.single-line-text {
+    white-space: normal;
+}
+
+.p3 {
+    font-size: 1.2rem;
+}
+
+.p4 {
+    font-size: 2rem;
+    color: white;
+}
+
+.p5 {
+    font-size: 1.5rem;
+    color: rgb(220, 216, 216);
+}
+
+.p6 {
+    font-size: 1.2rem;
+    color: rgb(219, 215, 215);
+}
+
+#Resume {
+    padding-top: 85px;
+    padding-left: 10%;
+    line-height: 30px;
+    height: 100vh;
+    color: rgb(226, 223, 223);
+}
+
+.p1 {
+    color: rgb(159, 155, 155);
+}
+
+.box1 {
+    font-size: 1.2rem;
+    border: 2px solid rgb(98, 95, 95);
+    width: 60%;
+    padding: 20px 40px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+#Contact {
+    padding: 100px 0;
+}
+
+.p7 {
+    text-align: center;
+    color: rgb(172, 170, 170);
+    font-size: 1.2rem;
+}
+
+.p8 {
+    text-align: center;
+    font-size: 2rem;
+    color: white;
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px;
+}
+
+.container1 {
+    width: 40%;
+}
+
+.container2 {
+    width: 40%;
+    color: rgb(188, 180, 180);
+}
+
+.form-control {
+    padding: 10px;
+    width: 100%;
+    color: rgb(188, 180, 180);
+    background-color: transparent;
+    border: 1px solid rgb(108, 101, 101);
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    color: rgb(188, 180, 180);
+    background-color: transparent;
+    border: 1px solid rgb(188, 180, 180);
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.info {
+    color: white;
+    font-size: 1.5rem;
+}
+
+.g {
+    font-size: 1rem;
+    color: rgb(222, 214, 214);
+}
+
+h2 {
+    color: white;
+}
+
+/* --- Media Queries for mobile devices --- */
+@media (max-width: 768px) {
+    /* Hide the desktop image and adjust the name section */
+    .image {
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        padding-top: 0;
+    }
+    
+    .name {
+        padding-right: 0;
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    .img {
+        width: 100%;
+        height: auto;
+    }
+    
+    .navbar {
+        justify-content: center;
+        column-gap: 20px;
+        padding: 10px 0;
+    }
+    
+    .navbar li a {
+        font-size: 14px;
+    }
+
+    /* Adjust the About section to stack content */
+    #About {
+        flex-direction: column;
+        height: auto;
+        padding-top: 80px;
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .img-fluid {
+        width: 100%;
+        height: auto;
+        padding: 0;
+    }
+    
+    .single-line-text {
+        padding-top: 20px;
+    }
+
+    .p3, .p4, .p5, .p6 {
+        width: 100%;
+        padding-left: 0;
+        text-align: center;
+    }
+
+    /* Adjust the Resume section */
+    #Resume {
+        padding: 80px 20px;
+        height: auto;
+        text-align: center;
+    }
+
+    .box1 {
+        width: 100%;
+        margin-left: 0;
+    }
+    
+    /* Adjust the Contact section */
+    .flex {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .container1, .container2 {
+        width: 100%;
+        padding-left: 0;
+        text-align: center;
+    }
+    
+    .form-control {
+        width: 90%;
+        margin: 0 auto 15px;
+    }
+    
+    form h2 {
+        text-align: center;
+    }
+    
+    .container {
+        padding: 0;
+    }
+
+    .btn {
+        width: 90%;
+    }
+    
+    .container2 h1 {
+        padding-top: 20px;
+    }
+}
+/* Add to the top of your CSS file or to the body selector */
+html,
+body {
+  overflow-x: hidden; /* Prevents horizontal scrolling */
+  width: 100%; /* Ensures the page doesn't exceed 100% of the viewport width */
+}
+
+* {
+  box-sizing: border-box; /* Ensures padding and borders are included in the element's total width and height */
+}
+
+/* Adjust the image to not overflow */
+.img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Ensure the navbar doesn't cause overflow */
+.navbar {
+  width: 100%;
+  padding-left: 0; /* Remove unnecessary padding that can cause overflow */
+  justify-content: space-around; /* Distribute items evenly */
+}
+
+/* Make sure the form container doesn't overflow */
+.container1 {
+  width: 90%; /* Use a percentage to be flexible */
+  margin: 0 auto; /* Center the container */
+  padding-left: 0; /* Remove padding that might cause overflow */
+}
+
+/* Make sure the contact info container doesn't overflow */
+.container2 {
+  width: 90%;
+  margin: 0 auto;
+  padding-left: 0;
+  text-align: center; /* Center the text for mobile */
+}
+
+/* Within your media query, ensure elements are not too wide */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap; /* Allow items to wrap to a new line if needed */
+  }
+
+  .box1 {
+    width: 90%; /* Reduce the width to prevent overflow */
+    margin: 0 auto 30px auto; /* Center the boxes and add a margin */
+  }
+
+  /* Make sure images scale correctly */
+  .img-fluid,
+  .img {
+    margin-right: 0px;
+    padding-right: 0%;
+    padding-left: 40%;
+    width: 75%;
+    height: auto;
+    margin: 0 auto;
+    display: block; /* Ensures centering works */
+  }
+}
